@@ -1,0 +1,1 @@
+Welcome to the python_pytest_selenium_pom_web_ui_Ecommerce wiki!
